@@ -9432,3 +9432,725 @@ Class 'metropolice_recruit' does not have a valid faction!
 [Helix] Item 'tfa_nmrih_spade' has a non-existent base! (base_equip_weapon)
 
 
+Тюленчик 🌊|2|STEAM_0:1:558462783
+
+[ERROR] gamemodes/militaryrp/plugins/equipment/cl_loot.lua:120: ambiguous syntax (function call x new statement) near '('
+  1. unknown - gamemodes/militaryrp/plugins/equipment/sh_plugin.lua:127
+   2. Include - [C]:-1
+    3. Load - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:55
+     4. LoadFromDir - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:268
+      5. Initialize - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:256
+       6. unknown - gamemodes/helix/gamemode/shared.lua:95
+
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_hatchet' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_bcd' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_chainsaw' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_spade' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+
+[ERROR] gamemodes/helix/gamemode/core/derma/cl_overrides.lua:72: attempt to call method 'SetFont' (a nil value)
+  1. SetFont - gamemodes/helix/gamemode/core/derma/cl_overrides.lua:72
+   2. OpenMenu - gamemodes/helix/gamemode/core/derma/cl_overrides.lua:220
+    3. DoClick - lua/vgui/dcombobox.lua:278
+     4. unknown - lua/vgui/dlabel.lua:256
+
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/equipment/cl_loot.lua:120: ambiguous syntax (function call x new statement) near '('
+  1. unknown - gamemodes/darkrp/plugins/equipment/sh_plugin.lua:127
+   2. Include - [C]:-1
+    3. Load - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:55
+     4. LoadFromDir - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:268
+      5. Initialize - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:256
+       6. unknown - gamemodes/helix/gamemode/shared.lua:95
+
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_hatchet' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_bcd' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_chainsaw' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_spade' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/equipment/cl_loot.lua:120: ambiguous syntax (function call x new statement) near '('
+  1. unknown - gamemodes/darkrp/plugins/equipment/sh_plugin.lua:127
+   2. Include - [C]:-1
+    3. Load - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:55
+     4. LoadFromDir - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:268
+      5. Initialize - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:256
+       6. Call - gamemodes/helix/gamemode/shared.lua:132
+        7. unknown - lua/includes/modules/gamemode.lua:33
+         8. DeriveGamemode - [C]:-1
+          9. unknown - gamemodes/darkrp/gamemode/cl_init.lua:2
+
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_hatchet' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_bcd' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_chainsaw' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_spade' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/equipment/cl_loot.lua:120: ambiguous syntax (function call x new statement) near '('
+  1. unknown - gamemodes/darkrp/plugins/equipment/sh_plugin.lua:127
+   2. Include - [C]:-1
+    3. Load - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:55
+     4. LoadFromDir - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:268
+      5. Initialize - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:256
+       6. Call - gamemodes/helix/gamemode/shared.lua:132
+        7. unknown - lua/includes/modules/gamemode.lua:33
+         8. DeriveGamemode - [C]:-1
+          9. unknown - gamemodes/darkrp/gamemode/cl_init.lua:2
+
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_hatchet' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_bcd' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_chainsaw' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_spade' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/equipment/cl_loot.lua:120: ambiguous syntax (function call x new statement) near '('
+  1. unknown - gamemodes/darkrp/plugins/equipment/sh_plugin.lua:127
+   2. Include - [C]:-1
+    3. Load - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:55
+     4. LoadFromDir - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:268
+      5. Initialize - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:256
+       6. Call - gamemodes/helix/gamemode/shared.lua:132
+        7. unknown - lua/includes/modules/gamemode.lua:33
+         8. DeriveGamemode - [C]:-1
+          9. unknown - gamemodes/darkrp/gamemode/cl_init.lua:2
+
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_hatchet' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/equipment/cl_loot.lua:120: ambiguous syntax (function call x new statement) near '('
+  1. unknown - gamemodes/darkrp/plugins/equipment/sh_plugin.lua:127
+   2. Include - [C]:-1
+    3. Load - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:55
+     4. LoadFromDir - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:268
+      5. Initialize - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:256
+       6. unknown - gamemodes/helix/gamemode/shared.lua:95
+
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_hatchet' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_bcd' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_chainsaw' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_spade' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+
+[ERROR] gamemodes/militaryrp/plugins/equipment/cl_loot.lua:120: ambiguous syntax (function call x new statement) near '('
+  1. unknown - gamemodes/militaryrp/plugins/equipment/sh_plugin.lua:127
+   2. Include - [C]:-1
+    3. Load - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:55
+     4. LoadFromDir - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:268
+      5. Initialize - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:256
+       6. unknown - gamemodes/helix/gamemode/shared.lua:95
+
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_hatchet' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_bcd' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_chainsaw' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_spade' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_assault' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_engineer' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_medic' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_mg' does not have a valid faction!
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+Class 'eir_officer' does not have a valid faction!
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/equipment/cl_loot.lua:120: ambiguous syntax (function call x new statement) near '('
+  1. unknown - gamemodes/darkrp/plugins/equipment/sh_plugin.lua:127
+   2. Include - [C]:-1
+    3. Load - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:55
+     4. LoadFromDir - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:268
+      5. Initialize - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:256
+       6. unknown - gamemodes/helix/gamemode/shared.lua:95
+
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_hatchet' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_bcd' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_chainsaw' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_spade' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:528: attempt to call method 'Acrylic' (a nil value)
+  1. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:528
+   2. PaintManual - [C]:-1
+    3. Paint - gamemodes/darkrp/plugins/custom_derma/derma/cl_subpanel.lua:293
+     4. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:374
+
+
+
+Тюленчик 🌊|2|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:528: attempt to call method 'Acrylic' (a nil value)
+  1. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:528
+   2. PaintManual - [C]:-1
+    3. Paint - gamemodes/darkrp/plugins/custom_derma/derma/cl_subpanel.lua:293
+     4. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:374
+
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:109: attempt to index field 'color' (a nil value)
+  1. GetAccent - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:109
+   2. PaintLight - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:1516
+    3. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:1793
+
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:109: attempt to index field 'color' (a nil value)
+  1. GetAccent - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:109
+   2. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:795
+    3. PaintManual - [C]:-1
+     4. Paint - gamemodes/darkrp/plugins/custom_derma/derma/cl_subpanel.lua:293
+      5. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:649
+
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:109: attempt to index field 'color' (a nil value)
+  1. GetAccent - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:109
+   2. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:721
+    3. PaintManual - [C]:-1
+     4. Paint - gamemodes/darkrp/plugins/custom_derma/derma/cl_subpanel.lua:293
+      5. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:649
+
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:109: attempt to index field 'color' (a nil value)
+  1. GetAccent - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:109
+   2. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:924
+    3. PaintManual - [C]:-1
+     4. Paint - gamemodes/darkrp/plugins/custom_derma/derma/cl_subpanel.lua:293
+      5. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:649
+
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:109: attempt to index field 'color' (a nil value)
+  1. GetAccent - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:109
+   2. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:924
+    3. PaintManual - [C]:-1
+     4. Paint - gamemodes/darkrp/plugins/custom_derma/derma/cl_subpanel.lua:293
+      5. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:649
+
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/equipment/cl_loot.lua:120: ambiguous syntax (function call x new statement) near '('
+  1. unknown - gamemodes/darkrp/plugins/equipment/sh_plugin.lua:127
+   2. Include - [C]:-1
+    3. Load - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:55
+     4. LoadFromDir - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:268
+      5. Initialize - gamemodes/helix/gamemode/core/libs/sh_plugin.lua:256
+       6. Call - gamemodes/helix/gamemode/shared.lua:132
+        7. unknown - lua/includes/modules/gamemode.lua:33
+         8. DeriveGamemode - [C]:-1
+          9. unknown - gamemodes/darkrp/gamemode/cl_init.lua:2
+
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_hatchet' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_bcd' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_chainsaw' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+[Helix] Item 'tfa_nmrih_spade' has a non-existent base! (base_equip_weapon)
+
+
+Тюленчик 🌊|3|STEAM_0:1:558462783
+
+[ERROR] gamemodes/helix/gamemode/core/libs/thirdparty/sh_tween.lua:271: Parameter 'listIntro' is missing from subject or isn't a number
+  1. assert - [C]:-1
+   2. checkSubjectAndTargetRecursively - gamemodes/helix/gamemode/core/libs/thirdparty/sh_tween.lua:271
+    3. checkNewParams - gamemodes/helix/gamemode/core/libs/thirdparty/sh_tween.lua:284
+     4. new - gamemodes/helix/gamemode/core/libs/thirdparty/sh_tween.lua:365
+      5. CreateAnimation - gamemodes/helix/gamemode/core/libs/sh_animation.lua:84
+       6. Add - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:1088
+        7. Populate - gamemodes/helix/gamemode/core/derma/cl_charload.lua:420
+         8. OnSlideUp - gamemodes/helix/gamemode/core/derma/cl_charload.lua:459
+          9. SlideUp - gamemodes/helix/gamemode/core/derma/cl_subpanel.lua:269
+           10. DoClick - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:1194
+            11. OnMouseReleased - lua/vgui/dlabel.lua:256
+             12. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:987
+
+
+
+Тюленчик 🌊|4|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:121: attempt to index field 'color' (a nil value)
+  1. GetAccent - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:121
+   2. PaintLight - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:1634
+    3. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:1937
+
+
+
+Тюленчик 🌊|4|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:121: attempt to index field 'color' (a nil value)
+  1. GetAccent - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:121
+   2. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:862
+    3. PaintManual - [C]:-1
+     4. Paint - gamemodes/darkrp/plugins/custom_derma/derma/cl_subpanel.lua:293
+      5. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:699
+
+
+
+Тюленчик 🌊|4|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:121: attempt to index field 'color' (a nil value)
+  1. GetAccent - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:121
+   2. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:771
+    3. PaintManual - [C]:-1
+     4. Paint - gamemodes/darkrp/plugins/custom_derma/derma/cl_subpanel.lua:293
+      5. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:699
+
+
+
+Тюленчик 🌊|4|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:121: attempt to index field 'color' (a nil value)
+  1. GetAccent - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:121
+   2. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:1003
+    3. PaintManual - [C]:-1
+     4. Paint - gamemodes/darkrp/plugins/custom_derma/derma/cl_subpanel.lua:293
+      5. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:699
+
+
+
+Тюленчик 🌊|4|STEAM_0:1:558462783
+
+[ERROR] gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:121: attempt to index field 'color' (a nil value)
+  1. GetAccent - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:121
+   2. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:1003
+    3. PaintManual - [C]:-1
+     4. Paint - gamemodes/darkrp/plugins/custom_derma/derma/cl_subpanel.lua:293
+      5. unknown - gamemodes/darkrp/plugins/custom_derma/derma/cl_character.lua:699
+
+
+
